@@ -230,6 +230,8 @@ main.shell{position:relative}
 @media(max-width:820px){#top.hero{min-height:520px!important;padding:62px 26px 52px!important;background-position:64% center!important}#top.hero .hero-copy{min-height:406px!important;max-width:100%!important}.order .wave{display:block!important;width:100%!important;margin-top:18px!important;padding:4px 0 0 42px!important}.order .wave:before{top:0!important;bottom:0!important;left:14px!important;right:auto!important;width:2px!important;height:auto!important}.order .wave article,.order .wave article:nth-child(even){min-height:78px!important;margin:0 0 14px!important;padding:0!important}.order .wave article:after,.order .wave article:nth-child(odd):after,.order .wave article:nth-child(even):after{top:7px!important;left:-35px!important;transform:none!important}}
 @media(max-width:560px){.about-v3 .aboutgrid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr))!important;grid-auto-rows:minmax(150px,auto)!important}.about-v3 .fact{padding:18px!important}.about-v3 .fact b{font-size:26px!important}.about-v3 .fact span{font-size:14px!important}}
 @media(max-width:820px){.btn,.catalog-link,#top.hero .tags a{min-height:40px!important;padding:0 16px!important;font-size:13px!important}#catalog .catalog-link{min-height:46px!important;padding:7px 8px 7px 17px!important}#catalog .catalog-link svg{width:30px;height:30px}}
+/* Мобильный первый экран и услуги: без боковых белых полей и с доступным окном услуги */
+@media(max-width:820px){html,body{overflow-x:hidden}main.shell{width:100%!important;transform:none!important}#top.hero{width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;padding-left:26px!important;padding-right:26px!important;border-radius:0!important}.service-modal{z-index:100!important;padding:12px!important}.service-modal-card{width:100%!important;max-height:calc(100dvh - 24px)!important}.service-modal-card>img{display:block!important;min-height:210px!important;height:210px!important}.service-modal-copy{display:block!important;padding:26px 22px 32px!important}.service-modal-copy h2{font-size:27px!important}.modal-close{z-index:4!important}.services-v3 .service-card-link{min-height:100px!important}}
 </style></head>
 <body>
 <main class="shell">
@@ -421,21 +423,21 @@ main.shell{position:relative}
 <div class="service-modal" id="service-installation" role="dialog" aria-modal="true" aria-labelledby="installation-title" hidden>
 <div class="service-modal-card">
 <button class="modal-close" type="button" aria-label="Закрыть"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-<img loading="lazy" decoding="async" src="assets/salon-workshop.jpg" alt="Подготовка памятника к установке">
+<img decoding="async" src="assets/salon-workshop.jpg" alt="Подготовка памятника к установке">
 <div class="service-modal-copy"><p class="modal-label">Услуга</p><h2 id="installation-title">Установка памятника на могилу</h2><p>Подготавливаем основание, аккуратно монтируем памятник и проверяем устойчивость конструкции. Работы выполняются с учётом особенностей участка.</p><p class="modal-price">Стоимость рассчитываем после консультации: она зависит от размера памятника, основания и условий на кладбище.</p><a class="btn fill modal-cta" href="#contact">Записаться на консультацию</a></div>
 </div>
 </div>
 <div class="service-modal" id="service-engraving" role="dialog" aria-modal="true" aria-labelledby="engraving-title" hidden>
 <div class="service-modal-card">
 <button class="modal-close" type="button" aria-label="Закрыть"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-<img loading="lazy" decoding="async" src="assets/salon-engraving.jpg" alt="Мастер выполняет гравировку на памятнике">
+<img decoding="async" src="assets/salon-engraving.jpg" alt="Мастер выполняет гравировку на памятнике">
 <div class="service-modal-copy"><p class="modal-label">Услуга</p><h2 id="engraving-title">Гравировка портрета</h2><p>Подготавливаем макет портрета, надписей и декоративных элементов, согласовываем его с вами и переносим на камень.</p><p class="modal-price">Стоимость зависит от размера портрета, сложности изображения и состава надписей. Подготовим расчёт после обсуждения задачи.</p><a class="btn fill modal-cta" href="#contact">Узнать стоимость</a></div>
 </div>
 </div>
 <div class="service-modal" id="service-landscaping" role="dialog" aria-modal="true" aria-labelledby="landscaping-title" hidden>
 <div class="service-modal-card">
 <button class="modal-close" type="button" aria-label="Закрыть"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-<div class="before-after"><figure><img loading="lazy" decoding="async" src="assets/before.jpg" alt="Участок до благоустройства"><figcaption>До</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/after.jpg" alt="Участок после благоустройства"><figcaption>После</figcaption></figure></div>
+<div class="before-after"><figure><img decoding="async" src="assets/before.jpg" alt="Участок до благоустройства"><figcaption>До</figcaption></figure><figure><img decoding="async" src="assets/after.jpg" alt="Участок после благоустройства"><figcaption>После</figcaption></figure></div>
 <div class="service-modal-copy"><p class="modal-label">Услуга</p><h2 id="landscaping-title">Благоустройство могилы</h2><p>Оформляем участок целиком: плитка, ограды, цветники, облицовка и аккуратное завершение пространства вокруг памятника.</p><p class="modal-price">Стоимость зависит от площади участка и выбранных материалов. Подскажем решение и подготовим смету после консультации.</p><a class="btn fill modal-cta" href="#contact">Обсудить благоустройство</a></div>
 </div>
 </div>
